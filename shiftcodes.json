@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-04T14:58+00:00",
+  "generated": "2026-12-04T22:33+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 38,
+    "found": 34,
     "error": null
    },
    {
@@ -139,7 +139,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-2-golden-keys/",
-    "found": 182,
+    "found": 153,
     "error": null
    },
    {
@@ -159,7 +159,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/bltps-golden-keys/",
-    "found": 159,
+    "found": 162,
     "error": null
    },
    {
@@ -187,7 +187,8 @@
     "communauté (mentalmars)",
     "mentalmars.com",
     "lockercodes.io",
-    "gamesradar.com"
+    "gamesradar.com",
+    "giga.de"
    ]
   },
   {
