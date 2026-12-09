@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-09T05:53+00:00",
+  "generated": "2026-12-09T21:15+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -69,8 +69,8 @@
    },
    {
     "url": "https://gamespace.com/all-articles/news/borderlands-4-shift-codes-all-active-codes/",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 23,
+    "error": null
    },
    {
     "url": "https://www.altchar.com/game-news/borderlands-4-all-shift-codes-july-2026-aP8mW4B35PQR",
@@ -79,8 +79,8 @@
    },
    {
     "url": "https://gametyrant.com/news/all-shift-codes-in-borderlands-4-and-how-to-redeem-them",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 3,
+    "error": null
    },
    {
     "url": "https://gurugamer.com/pc-console/list-of-all-shift-codes-in-borderland-4-september-2025-25567",
@@ -89,8 +89,8 @@
    },
    {
     "url": "https://thegamehaus.com/gaming/updated-borderlands-4-shift-codes-2025/2025/09/14/",
-    "found": 18,
-    "error": null
+    "found": 0,
+    "error": "HTTP 403"
    },
    {
     "url": "https://nextbite.io/en/reviews/borderlands-4-shift-codes-update-2026/",
