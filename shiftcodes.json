@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-13T21:52+00:00",
+  "generated": "2026-12-14T14:24+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -9,7 +9,7 @@
    },
    {
     "url": "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/",
-    "found": 72,
+    "found": 73,
     "error": null
    },
    {
@@ -154,7 +154,7 @@
    },
    {
     "url": "https://powerupgaming.co.uk/2023/11/13/borderlands-2-shift-codes/",
-    "found": 8,
+    "found": 0,
     "error": null
    },
    {
@@ -186,7 +186,8 @@
    "sources": [
     "communauté (mentalmars)",
     "mentalmars.com",
-    "lockercodes.io"
+    "lockercodes.io",
+    "gamesradar.com"
    ]
   },
   {
