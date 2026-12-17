@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-17T13:21+00:00",
+  "generated": "2026-12-17T19:46+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 35,
+    "found": 28,
     "error": null
    },
    {
@@ -173,9 +173,22 @@
     "error": null
    }
   ],
-  "count": 509
+  "count": 510
  },
  "codes": [
+  {
+   "code": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
+   "game": "Borderlands 4",
+   "reward": "Slay Ride Weapon SkinGolden Keys ",
+   "expires": "Jan 27, 2027",
+   "expired": false,
+   "first_seen": "2026-12-17T19:46+00:00",
+   "sources": [
+    "communauté (mentalmars)",
+    "mentalmars.com",
+    "lockercodes.io"
+   ]
+  },
   {
    "code": "SFF3J-5CHH3-B3J3T-TJB3T-3FCCX",
    "game": "Borderlands 4",
