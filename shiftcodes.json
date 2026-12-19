@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-19T12:25+00:00",
+  "generated": "2026-12-19T19:08+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 29,
+    "found": 30,
     "error": null
    },
    {
@@ -173,9 +173,21 @@
     "error": null
    }
   ],
-  "count": 511
+  "count": 512
  },
  "codes": [
+  {
+   "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+   "game": "Borderlands 4",
+   "reward": "",
+   "expires": "",
+   "expired": false,
+   "first_seen": "2026-12-19T19:08+00:00",
+   "sources": [
+    "mentalmars.com",
+    "lockercodes.io"
+   ]
+  },
   {
    "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
    "game": "Borderlands 4",
