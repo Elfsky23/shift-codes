@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-19T19:08+00:00",
+  "generated": "2026-12-19T23:55+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -69,8 +69,8 @@
    },
    {
     "url": "https://gamespace.com/all-articles/news/borderlands-4-shift-codes-all-active-codes/",
-    "found": 23,
-    "error": null
+    "found": 0,
+    "error": "HTTP 403"
    },
    {
     "url": "https://www.altchar.com/game-news/borderlands-4-all-shift-codes-july-2026-aP8mW4B35PQR",
@@ -179,13 +179,14 @@
   {
    "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
    "game": "Borderlands 4",
-   "reward": "",
-   "expires": "",
+   "reward": "Weapon SkinLocal Flavor",
+   "expires": "Dec 31, 2030",
    "expired": false,
    "first_seen": "2026-12-19T19:08+00:00",
    "sources": [
     "mentalmars.com",
-    "lockercodes.io"
+    "lockercodes.io",
+    "communauté (mentalmars)"
    ]
   },
   {
