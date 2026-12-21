@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-21T10:47+00:00",
+  "generated": "2026-12-21T21:08+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 30,
+    "found": 31,
     "error": null
    },
    {
@@ -173,9 +173,22 @@
     "error": null
    }
   ],
-  "count": 512
+  "count": 513
  },
  "codes": [
+  {
+   "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
+   "game": "Borderlands 4",
+   "reward": "Weapon SkinWave Collapse",
+   "expires": "Dec 31, 2030",
+   "expired": false,
+   "first_seen": "2026-12-21T21:08+00:00",
+   "sources": [
+    "communauté (mentalmars)",
+    "mentalmars.com",
+    "lockercodes.io"
+   ]
+  },
   {
    "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
    "game": "Borderlands 4",
