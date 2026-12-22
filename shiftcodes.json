@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated": "2026-12-22T10:24+00:00",
+  "generated": "2026-12-22T19:26+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 31,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    },
    {
     "url": "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/",
-    "found": 76,
+    "found": 77,
     "error": null
    },
    {
@@ -24,8 +24,8 @@
    },
    {
     "url": "https://space4games.com/en/games-en/borderlands-4-all-shift-codes/",
-    "found": 17,
-    "error": null
+    "found": 0,
+    "error": "ConnectTimeout"
    },
    {
     "url": "https://www.pcgamer.com/games/fps/borderlands-4-shift-codes/",
@@ -44,13 +44,13 @@
    },
    {
     "url": "https://www.sportskeeda.com/mmo/borderlands-4-shift-codes",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 51,
+    "error": null
    },
    {
     "url": "https://deltiasgaming.com/?p=344151",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 24,
+    "error": null
    },
    {
     "url": "https://esports.gg/guides/gaming/all-shift-codes-in-borderlands-4-september-2025",
@@ -89,8 +89,8 @@
    },
    {
     "url": "https://thegamehaus.com/gaming/updated-borderlands-4-shift-codes-2025/2025/09/14/",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 18,
+    "error": null
    },
    {
     "url": "https://nextbite.io/en/reviews/borderlands-4-shift-codes-update-2026/",
@@ -104,8 +104,8 @@
    },
    {
     "url": "https://space4games.com/de/games/borderlands-4-shift-codes/",
-    "found": 20,
-    "error": null
+    "found": 0,
+    "error": "ConnectTimeout"
    },
    {
     "url": "https://en.generacionxbox.com/borderlands-4-get-3-new-golden-keys-free-with-these-new-shift-codes/",
@@ -114,8 +114,8 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-3-golden-keys/",
-    "found": 90,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    },
    {
     "url": "https://www.rpgsite.net/feature/8991-borderlands-3-golden-keys-shift-codes-and-vip-codes-list",
@@ -139,8 +139,8 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-2-golden-keys/",
-    "found": 155,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    },
    {
     "url": "https://www.pcgamer.com/shift-codes-borderlands-2",
@@ -154,23 +154,23 @@
    },
    {
     "url": "https://powerupgaming.co.uk/2023/11/13/borderlands-2-shift-codes/",
-    "found": 8,
+    "found": 0,
     "error": null
    },
    {
     "url": "https://mentalmars.com/game-news/bltps-golden-keys/",
-    "found": 161,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-golden-keys/",
-    "found": 80,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    },
    {
     "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/",
-    "found": 52,
-    "error": null
+    "found": 0,
+    "error": "ConnectionError"
    }
   ],
   "count": 513
@@ -186,7 +186,8 @@
    "sources": [
     "communauté (mentalmars)",
     "mentalmars.com",
-    "lockercodes.io"
+    "lockercodes.io",
+    "gamesradar.com"
    ]
   },
   {
