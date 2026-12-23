@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-23T10:19+00:00",
+  "generated": "2026-12-23T19:05+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -114,7 +114,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-3-golden-keys/",
-    "found": 100,
+    "found": 90,
     "error": null
    },
    {
@@ -173,9 +173,20 @@
     "error": null
    }
   ],
-  "count": 513
+  "count": 514
  },
  "codes": [
+  {
+   "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+   "game": "Borderlands 4",
+   "reward": "",
+   "expires": "",
+   "expired": false,
+   "first_seen": "2026-12-23T19:05+00:00",
+   "sources": [
+    "lockercodes.io"
+   ]
+  },
   {
    "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
    "game": "Borderlands 4",
