@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-23T19:05+00:00",
+  "generated": "2026-12-24T01:31+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 31,
+    "found": 32,
     "error": null
    },
    {
@@ -173,18 +173,31 @@
     "error": null
    }
   ],
-  "count": 514
+  "count": 515
  },
  "codes": [
   {
-   "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+   "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
    "game": "Borderlands 4",
    "reward": "",
    "expires": "",
    "expired": false,
-   "first_seen": "2026-12-23T19:05+00:00",
+   "first_seen": "2026-12-24T01:31+00:00",
    "sources": [
     "lockercodes.io"
+   ]
+  },
+  {
+   "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+   "game": "Borderlands 4",
+   "reward": "Weapon SkinElectric Etch",
+   "expires": "Dec 31, 2030",
+   "expired": false,
+   "first_seen": "2026-12-23T19:05+00:00",
+   "sources": [
+    "lockercodes.io",
+    "communauté (mentalmars)",
+    "mentalmars.com"
    ]
   },
   {
