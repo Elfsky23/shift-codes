@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-27T13:31+00:00",
+  "generated": "2026-12-27T19:51+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -69,8 +69,8 @@
    },
    {
     "url": "https://gamespace.com/all-articles/news/borderlands-4-shift-codes-all-active-codes/",
-    "found": 0,
-    "error": "HTTP 403"
+    "found": 23,
+    "error": null
    },
    {
     "url": "https://www.altchar.com/game-news/borderlands-4-all-shift-codes-july-2026-aP8mW4B35PQR",
@@ -139,7 +139,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-2-golden-keys/",
-    "found": 157,
+    "found": 186,
     "error": null
    },
    {
@@ -159,7 +159,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/bltps-golden-keys/",
-    "found": 163,
+    "found": 166,
     "error": null
    },
    {
