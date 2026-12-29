@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-28T22:37+00:00",
+  "generated": "2026-12-29T07:19+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://beebom.com/borderlands-4-shift-codes/",
-    "found": 66,
+    "found": 73,
     "error": null
    },
    {
@@ -139,7 +139,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-2-golden-keys/",
-    "found": 157,
+    "found": 186,
     "error": null
    },
    {
@@ -186,7 +186,8 @@
    "sources": [
     "lockercodes.io",
     "communauté (mentalmars)",
-    "mentalmars.com"
+    "mentalmars.com",
+    "beebom.com"
    ]
   },
   {
@@ -200,7 +201,8 @@
     "lockercodes.io",
     "mentalmars.com",
     "communauté (mentalmars)",
-    "gamesradar.com"
+    "gamesradar.com",
+    "beebom.com"
    ]
   },
   {
@@ -214,7 +216,8 @@
     "lockercodes.io",
     "communauté (mentalmars)",
     "mentalmars.com",
-    "gamesradar.com"
+    "gamesradar.com",
+    "beebom.com"
    ]
   },
   {
@@ -228,7 +231,8 @@
     "communauté (mentalmars)",
     "mentalmars.com",
     "lockercodes.io",
-    "gamesradar.com"
+    "gamesradar.com",
+    "beebom.com"
    ]
   },
   {
@@ -242,7 +246,8 @@
     "mentalmars.com",
     "lockercodes.io",
     "communauté (mentalmars)",
-    "gamesradar.com"
+    "gamesradar.com",
+    "beebom.com"
    ]
   },
   {
@@ -257,7 +262,8 @@
     "mentalmars.com",
     "lockercodes.io",
     "gamesradar.com",
-    "giga.de"
+    "giga.de",
+    "beebom.com"
    ]
   },
   {
@@ -272,7 +278,8 @@
     "mentalmars.com",
     "lockercodes.io",
     "gamesradar.com",
-    "giga.de"
+    "giga.de",
+    "beebom.com"
    ]
   },
   {
