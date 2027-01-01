@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-31T23:41+00:00",
+  "generated": "2027-01-01T07:08+00:00",
   "sites": [
    {
     "url": "https://mentalmars.com/game-news/borderlands-4-shift-codes/",
-    "found": 34,
+    "found": 40,
     "error": null
    },
    {
@@ -114,7 +114,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-3-golden-keys/",
-    "found": 92,
+    "found": 103,
     "error": null
    },
    {
@@ -139,7 +139,7 @@
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-2-golden-keys/",
-    "found": 157,
+    "found": 158,
     "error": null
    },
    {
@@ -159,23 +159,35 @@
    },
    {
     "url": "https://mentalmars.com/game-news/bltps-golden-keys/",
-    "found": 163,
+    "found": 164,
     "error": null
    },
    {
     "url": "https://mentalmars.com/game-news/borderlands-golden-keys/",
-    "found": 82,
+    "found": 83,
     "error": null
    },
    {
     "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/",
-    "found": 54,
+    "found": 55,
     "error": null
    }
   ],
-  "count": 516
+  "count": 517
  },
  "codes": [
+  {
+   "code": "SFXT3-BXHSB-33TT3-3TTB3-ZJ6FX",
+   "game": "Borderlands 4",
+   "reward": "5 Golden Keys",
+   "expires": "Jan 5, 2027",
+   "expired": false,
+   "first_seen": "2027-01-01T07:08+00:00",
+   "sources": [
+    "communauté (mentalmars)",
+    "mentalmars.com"
+   ]
+  },
   {
    "code": "HXFTB-SK3RW-TJ333-TTBTT-HKW53",
    "game": "Borderlands 4",
